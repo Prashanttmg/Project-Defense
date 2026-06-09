@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        text-decoration: none;
+        border: none;
+        outline: none;
+        font-family:'Poppins', sans-serif;
+        }
+        html{
+            font-size: 62.5%;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background: linear-gradient(to right, white, rgb(36, 246, 123));
+            color:  black;
+        }
+        header{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1rem 9%;
+            background-color: transparent;
+            filter: drop-shadow(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: linear-gradient(to right, white, rgb(26, 179, 230));
+        }
+        img{
+            padding: 0;
+            height: 5rem;
+            cursor: pointer;
+            transition: 0.5s ease;
+        }
+        .logo:hover{
+            transform: scale(1.1);
+        }
+        .container{
+            margin-top:10%;
+        }
+        nav a{
+            font-size: 1.8rem;
+            color: black;
+            margin-left: 4rem;
+            font-weight: 500;
+            transition: 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+        
+        @media(max-width:995px){
+            nav{
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 40%;
+                border-left: 3px solid grey;
+                border-bottom: 3px solid grey;
+                border-bottom-left-radius: 2rem;
+                padding: 1rem solid;
+                background-color: black;
+                border-top: 1rem solid black;
+            }
+            nav.active{
+                display: block;
+            }
+            nav a{
+                display: block;
+                font-size: 2rem;
+                margin: 3rem 0;
+            }
+            nav a:hover, nav a.active{
+                padding: 1rem;
+                border-radius: 0.5rem;
+                border-bottom: 0.5rem solid grey;
+            }
+        }
+        nav a:hover, nav a.active{
+        padding: 1rem;
+        border-radius: 0.5rem;
+        border-bottom: 0.5rem solid grey;
+        color: rgb(104, 80, 2);
+    }
+    .container{
+        flex: 1;
+    }
+    h1{
+        margin-left: 5%;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      padding: 0 5%;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      background-color: #10b981;
+    }
+    .icon {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      font-size: 16px;
+      margin: 0;
+      color: #333;
+    }
+    .highlight {
+      background: #10b981;
+      color: white;
+    }
+    .highlight h3 {
+      color: white;
+    }
+    .highlight .icon {
+      color: white;
+    }
+    .footer{
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            padding: 1.5rem 9%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(to right, white, rgb(26, 179, 230));
+        }
+        .footer h2{
+            font-size: 1.5rem;
+            color: black;
+        }
+        .social-icons a{
+            color: black;
+            margin-left: 15px;
+            font-size: 1.8rem;
+            transition: 0.3s;
+        }
+        .social-icons a:hover{
+            color: white;
+            transform: scale(1.2);
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><img src="logo.png" alt=""></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="patient.php">Patient Portal</a>
+            <a href="doctors.php">Doctors</a>
+            <a href="contact.php">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Hospital Services</h1><br>
+        <div class="grid">
+            <div class="card">
+                <div class="icon">🏠</div>
+                <h3>Out-patient Services</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🏢</div>
+                <h3>Day Care Services</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">💊</div>
+                <h3>Wellness Packages</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">❤️</div>
+                <h3>Immunization Services</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🛏️</div>
+                <h3>Intensive Care Unit (ICUs)</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚑</div>
+                <h3>24x7 Emergency & Trauma Care</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">💉</div>
+                <h3>Pharmacy</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">❤️</div>
+                <h3>Cardiology & Pediatric Cardiology</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🧠</div>
+                <h3>Nephrology & Dialysis Unit</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🧠</div>
+                <h3>Neuro Psychiatry</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🏥</div>
+                <h3>General & GI Surgery</h3>
+            </div>
+
+            <div class="card">
+                <div class="icon">🦴</div>
+                <h3>Orthopedics & Trauma Care</h3>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <h2>&copy;2021,Kuma lifeCare Hospital. All right Reserved</h2>
+        <div class="social-icons">
+        <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+</body>
+</html>
